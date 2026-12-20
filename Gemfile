@@ -27,3 +27,6 @@ gem "minimal-mistakes-jekyll"
 group :jekyll_plugins do
 end
 
+
+# Ruby 3.4+/Arch no longer exposes these to bundler by default
+gem "erb"

@@ -4,31 +4,28 @@ title: About
 permalink: /about/
 ---
 
-> "For to me to live is Christ, and to die is gain." *Philippians 1:21*
+{% include figure popup=true image_path="/assets/pics/2026/12/tommyfamily.webp" caption="Tommy, Lin, and Gabrielle Downs" %}
 
-I'm the 3rd oldest in a large family with 6 sisters, and 3 brothers all from the same parents. We're all best friends and it's been the biggest blessing in my life apart from knowing Jesus Christ.
+My name is Tommy, I'm a missionary with [Overland Missions](http://overlandmissions.com) serving in Cambodia since 2021. In 2025 I married a Khmer woman named Lin and our daughter was born the following year.
 
-{% include figure popup=true image_path="/assets/pics/fam2025.jpg" caption="New family photo." %}
+Our team includes Americans and Cambodians that are working to see Cambodia transformed by the gosepl and equipped to be a stronghold for the Kingdom of Heaven. We preach the gospel of Jesus Christ in the villages and we train up Cambodians young and old to be missionaries to their communities and beyond.
 
-My name is Thomas Nelson Downs, named after my great uncle [*"The King of Koins"*](https://en.wikipedia.org/wiki/Thomas_Nelson_Downs). My friends call me *Tommy*, teachers call me *Tom*, telemarketers call me *Thomas*, but Jesus calls me His. I once wanted a name for myself, or to accomplish some great work of intellect or engineering, but I now see that that was meaningless and fleeting; now all that I care for is to exalt the name of Christ and raise people up to full maturity in Him.
+> Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come! *(2 Corinthians 5:17)*
 
-Relationships are what matter; so I've set my focus on them. People are drawn to Jesus by seeing how we love them as Christ loves us. Christ came for a relationship with us, not to write a book, but to be married to us the church.
+We've seen so many lives changed: witch doctors and demon oppressed people set free, sick people healed, drunkards restored to sobriety, and the hopeless have found hope in Jesus. It's a work that takes work and patience and prayer.
 
-We're new creations in Christ. Who we used to be is insignificant. Christ has taken our sin and our guilt and our shame.
+In 2026, with the help of the team, Charity Smith launched a 2 month *Cambodian Overland Missions Training*; and now those 10 graduates are speaking at churches and partnering with other Cambodians to supply the people and funds for greater ministry.
 
-> "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new." *2 Corinthians 5:17*
+My wife and I are responsible for leading the team that is in Kulen district as our team grows and grows. And our boss, Marlin, on top of managing Cambodia and the rest of Asia, is working hard to develop our [Cambodian base](https://overlandmissions.com/give/basecambodia) to be a suitable place for revival meetings, trainings and hosting the international community for conferences.
 
-We're sons of God, priests of God, heirs of God.
+I'm so excited for everyone on our team in Cambodia.
 
-> "and if children, then heirs; heirs of God, and joint heirs with Christ; if indeed we suffer with him, that we may also be glorified with him." *Romans 8:17*
+Be sure to reach out to me:
 
-I'm a missionary with [Overland Missions](http://overlandmissions.com) in Cambodia.
+> Email: [Tommy@OverlandMissions.com](mailto:tommy@overlandmissions.com)  
+> Facebook: [facebook.com/tnelsondowns](https://facebook.com/tnelsondowns)  
+> YouTube: [youtube.com/tnelsond](https://youtube.com/tnelsond)  
 
-After 3 years in Cambodia I married a Khmer woman named Lin. We work together and we have one child.
+To partner with us, you can go [here](https://www.overlandmissions.com/donate/tommyd)
 
-{% include figure popup=true image_path="/assets/pics/2026/09/rev-fam2.webp" caption="Tommy, Lin, and Gabrielle." %}
-
-If there's any way I can help you, reach out:
-
-> [Tommy@OverlandMissions.com](mailto:tommy@overlandmissions.com)
-
+Be blessed!
